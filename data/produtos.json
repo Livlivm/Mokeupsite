@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "nome": "flores vermelhas(rosas)",
+        "descricao": "Flores vinda do campo ",
+        "preco": 38.9,
+        "quantidade": 20,
+        "img": "https://i.pinimg.com/1200x/22/5d/df/225ddf2fca82ebae8d7d705b23b1c5f5.jpg"
+    },
+    {
+        "id": 2,
+        "nome": "flores azuis ",
+        "descricao": "Rosas branca atingidas de azul ",
+        "preco": 40.9,
+        "quantidade": 20,
+        "img": "https://i.pinimg.com/736x/15/61/79/156179cd8464d1b5a6f76d5697d79ffc.jpg"
+    },
+    {
+        "id": 3,
+        "nome": "flor do campo",
+        "descricao": "flores coloridas do campo",
+        "preco": 70.9,
+        "quantidade": 15,
+        "img": ""
+    },
+    {
+        "id": 4,
+        "nome": "flor amarelas",
+        "descricao": "Amarelas naturais",
+        "preco": 28.9,
+        "quantidade": 20,
+        "img": "https://i.pinimg.com/1200x/b4/52/10/b452109a8acd8fdfe67e1c70121e5406.jpg"
+    },
+    {
+        "id": 5,
+        "nome": "Girassois",
+        "descricao": "Direto do campo ",
+        "preco": 90.9,
+        "quantidade": 13,
+        "img": ""
+    },
+    {
+        "id": 6,
+        "nome": "Peonia",
+        "descricao": "Vind dos campos mais belos",
+        "preco": 70.7,
+        "quantidade": 20,
+        "img": "https://i.pinimg.com/736x/20/d9/75/20d975ae5d4f33d0caed1a0dad56b4a1.jpg"
+    },
+    {
+        "id": 7,
+        "nome": "Tulipa",
+        "descricao": "Unicas e belas ",
+        "preco": 100.9,
+        "quantidade": 12,
+        "img": "https://i.pinimg.com/1200x/00/38/e4/0038e4d173b08db1090106df5c353235.jpg"
+    },
+    {
+        "id": 8,
+        "nome": "flores misturadas",
+        "descricao": "Escolha quais vc quer , use sua criatividade ",
+        "preco": 150.9,
+        "quantidade": 0,
+        "img": "https://i.pinimg.com/1200x/c8/7d/50/c87d50cce625965a17442aa0d9c2fb39.jpg"
+    },
+    {
+        "id": 9,
+        "nome": "Rosas Verdes",
+        "descricao": "Flores unicas ",
+        "preco": 60.8,
+        "quantidade": 10,
+        "img": ""
+    },
+    {
+        "id": 10,
+        "nome": "Rosas diversas",
+        "descricao": "rosas naturais e atingidas",
+        "preco": 80.8,
+        "quantidade": 0,
+        "img": ""
+    }
+]

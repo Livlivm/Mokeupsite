@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    /*letras e o titulo*/
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+/*um card do lado do outro*/
+main{
+    display: Flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+/*card*/
+.card{
+width: 100%;
+max-width: 400px;
+padding: 10px;
+border: solid 1px #eeaf79;
+box-shadow: 0 0 5px #e68244;
+border-radius: 5px;
+& img{
+    width: 100%;
+
+}
+}
